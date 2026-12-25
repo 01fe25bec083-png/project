@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A student project that teaches practical digital safety habits.">
+  <title>Digital Safety Awareness</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Digital Safety Awareness home">
+        <span class="brand-mark">DS</span>
+        <span>Digital Safety</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#learn">Learn</a>
+        <a href="#checklist">Safety checklist</a>
+        <a href="#quiz">Quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">A STUDENT LEARNING PROJECT</p>
+          <h1>Use the internet.<br><span>Stay safe online.</span></h1>
+          <p class="hero-copy">Simple, useful guidance for protecting your accounts, recognising suspicious messages and managing information online.</p>
+          <a class="button" href="#learn">Explore the guide</a>
+        </div>
+        <div class="hero-card" aria-label="Digital safety reminder">
+          <div class="shield">✓</div>
+          <h2>Pause. Check. Protect.</h2>
+          <p>Think before you click, share or download.</p>
+          <div class="mini-row"><span>01</span> Check the sender</div>
+          <div class="mini-row"><span>02</span> Use strong passwords</div>
+          <div class="mini-row"><span>03</span> Keep private data private</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="learn">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">LEARN THE BASICS</p>
+          <h2>Small habits make a difference</h2>
+          <p>Review these topics to build confidence with everyday digital tasks.</p>
+        </div>
+        <div class="topic-grid">
+          <article class="topic-card">
+            <div class="topic-icon">🔐</div>
+            <h3>Password safety</h3>
+            <p>Use a different, hard-to-guess password for each important account. A password manager can help you keep track of them.</p>
+          </article>
+          <article class="topic-card">
+            <div class="topic-icon">✉️</div>
+            <h3>Email and phishing</h3>
+            <p>Be careful with unexpected messages, urgent demands, unknown attachments and links that do not match the sender's organisation.</p>
+          </article>
+          <article class="topic-card">
+            <div class="topic-icon">🌐</div>
+            <h3>Safe browsing</h3>
+            <p>Check website addresses carefully. A padlock helps protect a connection, but it does not prove that a website is trustworthy.</p>
+          </article>
+          <article class="topic-card">
+            <div class="topic-icon">☁️</div>
+            <h3>Cloud storage</h3>
+            <p>Store files in organised folders, review sharing permissions and avoid making private documents public.</p>
+          </article>
+          <article class="topic-card">
+            <div class="topic-icon">🗂️</div>
+            <h3>Files and backups</h3>
+            <p>Use clear file names, keep folders organised and maintain a separate backup of important work.</p>
+          </article>
+          <article class="topic-card">
+            <div class="topic-icon">🧭</div>
+            <h3>Digital judgement</h3>
+            <p>Check information with reliable sources before sharing it. Look at the author, date and evidence behind a claim.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="checklist">
+      <div class="container checklist-layout">
+        <div>
+          <p class="eyebrow">QUICK REVIEW</p>
+          <h2>Your everyday safety checklist</h2>
+          <p>Tick each action after you have checked it. This checklist runs in your browser and is not sent to a server.</p>
+        </div>
+        <div class="checklist" id="safetyChecklist">
+          <label><input type="checkbox"> I use unique passwords for important accounts.</label>
+          <label><input type="checkbox"> I enable two-step verification where available.</label>
+          <label><input type="checkbox"> I check links before opening them.</label>
+          <label><input type="checkbox"> I avoid sharing passwords or verification codes.</label>
+          <label><input type="checkbox"> I review who can access shared cloud files.</label>
+          <label><input type="checkbox"> I keep backups of important documents.</label>
+          <p class="check-progress" id="checkProgress">0 of 6 checked</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="quiz">
+      <div class="container quiz-container">
+        <div class="section-heading">
+          <p class="eyebrow">TEST YOUR KNOWLEDGE</p>
+          <h2>Digital safety mini quiz</h2>
+          <p>Answer all five questions to see your result.</p>
+        </div>
+        <form id="quizForm" class="quiz-form">
+          <fieldset>
+            <legend>1. You receive an unexpected email asking you to confirm your password. What should you do?</legend>
+            <label><input type="radio" name="q1" value="a"> Reply with your password</label>
+            <label><input type="radio" name="q1" value="b"> Avoid the link and verify through the official website or app</label>
+            <label><input type="radio" name="q1" value="c"> Forward it to everyone</label>
+          </fieldset>
+          <fieldset>
+            <legend>2. Which password habit is safer?</legend>
+            <label><input type="radio" name="q2" value="a"> Reuse one password everywhere</label>
+            <label><input type="radio" name="q2" value="b"> Use your name and birth year</label>
+            <label><input type="radio" name="q2" value="c"> Use a unique, long password for each account</label>
+          </fieldset>
+          <fieldset>
+            <legend>3. What should you check before sharing a cloud document?</legend>
+            <label><input type="radio" name="q3" value="a"> Its access permissions</label>
+            <label><input type="radio" name="q3" value="b"> Only its file colour</label>
+            <label><input type="radio" name="q3" value="c"> Nothing</label>
+          </fieldset>
+          <fieldset>
+            <legend>4. Does a padlock icon guarantee that a website is honest?</legend>
+            <label><input type="radio" name="q4" value="a"> Yes, always</label>
+            <label><input type="radio" name="q4" value="b"> No, it mainly indicates an encrypted connection</label>
+            <label><input type="radio" name="q4" value="c"> Only on social media</label>
+          </fieldset>
+          <fieldset>
+            <legend>5. Why should you back up important files?</legend>
+            <label><input type="radio" name="q5" value="a"> To make the files public</label>
+            <label><input type="radio" name="q5" value="b"> To remove the need for passwords</label>
+            <label><input type="radio" name="q5" value="c"> To have another copy if the original is lost or damaged</label>
+          </fieldset>
+          <button class="button" type="submit">Check my answers</button>
+          <p id="quizResult" class="quiz-result" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p><strong>Digital Safety Awareness</strong><br><span>A simple educational website created as a student project.</span></p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
